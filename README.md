@@ -1,5 +1,5 @@
 <!-- Modèle d'une entrée du journal de veille : copiez ce bloc en haut de README.md à chaque veille. -->
-# Mon joournal de veille
+# Mon journal de veille
 ## 30/10/2026 — Les mots de passes
 
 - **Source** : [Mots de passe : recommandations pour maîtriser sa sécurité](https://www.cnil.fr/fr/mots-de-passe-recommandations-pour-maitriser-sa-securite) — La CNIL (en anglais si possible)
@@ -7,3 +7,11 @@
  renouveler régulièrement le mot de passe, créer un mot de passe robuste ( long et complèxe ).
 - **Pourquoi c'est utile pour un développeur web** : C'est utile pour protéger ses données, son travail, ...
 - **Ce que je vais faire ou vérifier** : Faire des connections à double facteur lorsque possibe et changer régulièrement mes mots de passe...
+
+- semaine 07 : veille toSorted :
+Nom : Change Array by Copy
+Auteurs : Ashley Claymore et Robin Ricard
+Année : 2023
+Version ECMAScript : ES2023
+
+toSorted vient de Change Array by Copy, année de publication prévue 2023 (liste vérifiée le 10/11/2026), avec toReversed, toSpliced et with.
