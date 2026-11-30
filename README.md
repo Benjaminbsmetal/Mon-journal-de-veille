@@ -16,3 +16,7 @@ Année : 2023
 Version ECMAScript : ES2023
 
 toSorted vient de Change Array by Copy, année de publication prévue 2023 (liste vérifiée le 10/11/2026), avec toReversed, toSpliced et with.
+
+-semaine 8 : veille / l’antisèche de l’OWASP sur la prévention du XSS.
+
+Règles applicables au projet : afficher toute donnée avec textContent (« safe sinks ») ; ne jamais mettre une donnée extérieure dans innerHTML ; valider les saisies.
